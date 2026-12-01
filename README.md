@@ -1,4 +1,5 @@
 # ₿ Crypto Market Analyzer
+<img width="1919" height="979" alt="image" src="https://github.com/user-attachments/assets/0e9a99ca-822e-4dd9-8752-0c75e3c510d3" />
 
 ## 📌 О проекте
 
