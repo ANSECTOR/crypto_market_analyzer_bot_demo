@@ -3,9 +3,13 @@
 
 ## Инструкция по запуску
 - 1.Распакуйте zip папку с проектом 
+
 - 2.Нажмите правой кнопкой мыши в папке с проектом а затем "открыть в терминале"
+
 <img width="574" height="329" alt="image" src="https://github.com/user-attachments/assets/604b174c-8233-4dc1-bbdf-3d271d0fdeb1" />
+
 - 3.Далее откроется окно терминала в котором нудно будет ввести "python gui_app.py"
+
 <img width="959" height="347" alt="image" src="https://github.com/user-attachments/assets/dec384a4-64b0-477a-a79e-c14891261f34" />
 
 
