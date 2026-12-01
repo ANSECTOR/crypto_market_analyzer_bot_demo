@@ -6,11 +6,12 @@
 
 - 2.Нажмите правой кнопкой мыши в папке с проектом а затем "открыть в терминале"
 
-<img width="574" height="329" alt="image" src="https://github.com/user-attachments/assets/604b174c-8233-4dc1-bbdf-3d271d0fdeb1" />
+<img width="1147" height="659" alt="Снимок экрана 2026-12-01 220758" src="https://github.com/user-attachments/assets/74a7e8ce-7914-4148-a972-af98c81bd565" />
+
 
 - 3.Далее откроется окно терминала в котором нудно будет ввести "python gui_app.py"
 
-<img width="959" height="347" alt="image" src="https://github.com/user-attachments/assets/dec384a4-64b0-477a-a79e-c14891261f34" />
+
 
 
 ## 📌 О проекте
