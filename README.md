@@ -11,6 +11,7 @@
 
 - 3.Далее откроется окно терминала в котором нудно будет ввести "python gui_app.py"
 
+<img width="959" height="312" alt="Снимок экрана 2026-12-01 221036" src="https://github.com/user-attachments/assets/7029d77c-62b7-4c11-9687-a82df9d48ae7" />
 
 
 
